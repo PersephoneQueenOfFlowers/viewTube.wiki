@@ -1,6 +1,6 @@
 Welcome to the viewTube wiki!
 
-[viewTube List](/MVP-List)
+[viewTube List](https://github.com/TheSethness/viewTube/wiki)
 * MVP List
 * Schema
 * Sample State
