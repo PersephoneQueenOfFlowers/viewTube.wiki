@@ -1,6 +1,6 @@
 Welcome to the viewTube wiki!
 
-[viewTube List](#)
+[viewTube List](/MVP-List)
 * MVP List
 * Schema
 * Sample State
