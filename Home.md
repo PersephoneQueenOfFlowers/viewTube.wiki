@@ -1,7 +1,6 @@
 Welcome to the viewTube wiki!
 
-# viewTube Design Documents
-* viewTube Live
+[viewTube List](#)
 * MVP List
 * Schema
 * Sample State
