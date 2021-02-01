@@ -19,5 +19,5 @@
 </li>
 <li><code>Videoindex</code></li>
 
-<li><code>/videos/new</code><span>ChirpForm</span></li>
+<li><code>/videos/new</code><span>VideoForm</span></li>
 </ul>
