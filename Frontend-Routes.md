@@ -17,7 +17,6 @@
 <li>
 <code>/users/:userId</code><span>ProfileComponent</span>
 </li>
-<li><code>Videoindex</code></li>
 
 <li><code>/videos/new</code><span>VideoForm</span></li>
 </ul>
