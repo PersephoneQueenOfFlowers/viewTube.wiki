@@ -10,7 +10,7 @@
 </li>
 <li><code>/feed</code><span>videoIndex</span>
 </li>
-<li><code>VideoItem</code></li>
+<li><code>VideoItem</code><span>/videos/:videoId</span></li>
 </ul>
 
 <ul>
@@ -20,8 +20,4 @@
 <li><code>Videoindex</code></li>
 
 <li><code>/videos/new</code><span>ChirpForm</span></li>
-
-<li>
-<code>/videos/:videoId</code><span<ChirpShow</span>
-</li>
 </ul>
