@@ -4,7 +4,7 @@ Welcome to the viewTube wiki!
 * [MVP List](https://github.com/TheSethness/viewTube/wiki/MVP-List)
 * [Schema](https://github.com/TheSethness/viewTube/wiki/Schema)
 * sample state
-* frontend routes and components
+* [frontend routes / components](https://github.com/TheSethness/viewTube/wiki/Frontend-Routes)
 * [backend routes](https://github.com/TheSethness/viewTube/wiki/Backend-Routes)
 
 
