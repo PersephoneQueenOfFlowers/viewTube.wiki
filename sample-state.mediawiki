@@ -1,6 +1,6 @@
 {
-  entities: {
-      videos: {
+ entities: {
+    videos: {
       1: {
         id: 1,
         title: 'Sam Rivers: Beatrice',
