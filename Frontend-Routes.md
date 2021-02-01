@@ -11,9 +11,6 @@
 <li><code>/feed</code><span>videoIndex</span>
 </li>
 <li><code>/videos/:videoId</code><span>VideoItem</span></li>
-</ul>
-
-<ul>
 <li>
 <code>/users/:userId</code><span>ProfileComponent</span>
 </li>
