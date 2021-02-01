@@ -8,7 +8,7 @@
 <h2>API Endpoints</h2>
 <h3>users</h3>
 <ul>
-<li><code>GET /api/users</code> - returns videos the user has uploaded</li>
+<li><code>GET /api/users</code> - returns videos the logged-in user has uploaded</li>
 <li><code>POST /api/users</code> - sign up</li></ul>
 
 <h3>session</h3>
