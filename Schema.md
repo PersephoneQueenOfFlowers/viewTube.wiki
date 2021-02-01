@@ -127,7 +127,7 @@
 <td align="left">not null, indexed, foreign key</td>
 </tr>
 <tr>
-<td align="left"><code>chirp_id</code></td>
+<td align="left"><code>video_id</code></td>
 <td align="center">integer</td>
 <td align="left">not null, indexed, foreign key</td>
 </tr>
