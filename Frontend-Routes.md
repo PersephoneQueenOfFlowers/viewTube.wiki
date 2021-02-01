@@ -8,7 +8,7 @@
 </li>
 <li><code>/signup</code><span>SessionForm</span>
 </li>
-<li><code>/feed</code><span>videoIndex</span>
+<li><code>/videos</code><span>videoIndex</span>
 </li>
 <li><code>/videos/:videoId</code><span>VideoItem</span></li>
 <li>
