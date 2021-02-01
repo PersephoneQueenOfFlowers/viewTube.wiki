@@ -16,4 +16,8 @@
 </li>
 
 <li><code>/videos/new</code><span>video form</span></li>
+
+<li>
+<code>/videos/:videoId/comment</code><span>video comment</span>
+</li>
 </ul>
