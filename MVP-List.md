@@ -1,5 +1,5 @@
 
-ViewTube is a video-sharing platform that allows users to upload, view, rate, and comment on video clips.
+ViewTube is a video-sharing platform that allows users to upload, view, like, and comment on video clips.
  
 1. Hosting on Heroku (02/05/2021)
 2. New account creation, login (02/05/2021)
