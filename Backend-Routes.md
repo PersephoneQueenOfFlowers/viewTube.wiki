@@ -37,4 +37,11 @@
 <code>DELETE /api/likes/:id</code> - unlike a video</li>
 </ul>
 
+<h3>comments</h3>
+<ul>
+<li>
+<code>POST /api/comments</code> - comment on a video</li>
+<li>
+<code>DELETE /api/comment/:id</code> - delete comment for that video</li>
+</ul>
 
