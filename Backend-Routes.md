@@ -11,16 +11,14 @@
 <li><code>GET /api/users</code> - returns the user information of videos for that user and for the User Search feature</li>
 <li><code>POST /api/users</code> - sign up</li></ul>
 
-<h3>
-<code>session</code>
-</h3>
+<h3>session</h3>
 <ul>
 <li>
 <code>POST /api/session</code> - log in</li>
 <li>
 <code>DELETE /api/session</code> - log out</li>
 </ul>
-<h3><code>videos</code></h3>
+<h3>videos</h3>
 <ul>
 <li>
 <code>GET /api/videos</code> - returns relevant videos (filtered by <code>data</code>/<code>params</code>)</li>
@@ -31,7 +29,7 @@
 <li>
 <code>DELETE /api/videos/:id</code> - deletes a video</li>
 </ul>
-<h3><code>likes</code></h3>
+<h3>likes</h3>
 <ul>
 <li>
 <code>POST /api/likes</code> - like a video</li>
