@@ -4,16 +4,16 @@
 <code>/</code><span>landing page</span>
 </li>
 <li>
-<code>/login</code><span>SessionForm</span>
+<code>/login</code><span>session form</span>
 </li>
-<li><code>/signup</code><span>SessionForm</span>
+<li><code>/signup</code><span>session form</span>
 </li>
-<li><code>/videos</code><span>videoIndex</span>
+<li><code>/videos</code><span>video index</span>
 </li>
-<li><code>/videos/:videoId</code><span>VideoItem</span></li>
+<li><code>/videos/:videoId</code><span>video item</span></li>
 <li>
-<code>/users/:userId</code><span>Profile Page</span>
+<code>/users/:userId</code><span>profile page</span>
 </li>
 
-<li><code>/videos/new</code><span>VideoForm</span></li>
+<li><code>/videos/new</code><span>video form</span></li>
 </ul>
