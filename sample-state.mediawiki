@@ -3,16 +3,19 @@
     videos: {
       1: {
         id: 1,
+        title: 'Sam Rivers: Beatrice',
         url: 'https://www.youtube.com/watch?v=HxMIiTW59Co&list=RDHxMIiTW59Co&start_radio=1',
         author_id: 34
       },
       2: {
         id: 2,
+        title: 'Miles Davis Quartet: On Green Dolphin Street',
         url: 'https://www.youtube.com/watch?v=fsJ3JjpZyoA&list=RDHxMIiTW59Co&index=2',
         author_id: 35
       },
       3: {
         id: 3,
+        title: 'John Coltrane: Giant Steps',
         url: 'https://www.youtube.com/watch?v=xGVdAlxlp18&list=RDHxMIiTW59Co&index=5',
         author_id: 36
       }
