@@ -148,11 +148,11 @@
 <code>user_id</code> references <code>users</code>
 </li>
 <li>
-<code>chirp_id</code> references <code>chirps</code>
+<code>video_id</code> references <code>video</code>
 </li>
-<li>index on <code>[:chirp_id, :user_id], unique: true</code>
+<li>index on <code>[:video_id, :user_id], unique: true</code>
 </li>
 </ul>
-<p>// We don't need a separate index for <code>chirp_id</code> or <code>user_id</code> because the first index adds it for us.</p>
+<p>// We don't need a separate index for <code>video_id</code> or <code>user_id</code> because the first index adds it for us.</p>
 
             </div>
