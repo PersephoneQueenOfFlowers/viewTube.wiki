@@ -8,7 +8,7 @@
 <h2>API Endpoints</h2>
 <h3>users</h3>
 <ul>
-<li><code>GET /api/users</code> - returns the user information of displayed chirps and for the User Search feature</li>
+<li><code>GET /api/users</code> - returns the user information of videos for that user and for the User Search feature</li>
 <li><code>POST /api/users</code> - sign up</li></ul>
 
 <h3>
@@ -25,11 +25,11 @@
 <li>
 <code>GET /api/videos</code> - returns relevant videos (filtered by <code>data</code>/<code>params</code>)</li>
 <li>
-<code>GET /api/videos/:id</code> - returns video</li>
+<code>GET /api/videos/:id</code> - returns the video with the specified id</li>
 <li>
 <code>POST /api/videos</code> - uploads a video</li>
 <li>
-<code>DELETE /api/videos/:id</code> - remove a video</li>
+<code>DELETE /api/videos/:id</code> - deletes a video</li>
 </ul>
 <h3><code>likes</code></h3>
 <ul>
