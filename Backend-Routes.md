@@ -36,5 +36,5 @@
 <li>
 <code>DELETE /api/likes/:id</code> - unlike a video</li>
 </ul>
-<p>Note: likes does not include a <code>GET</code> route because we will have these routes render the <code>api/videos/show.json.jbuilder</code> view.</p>
+
 
