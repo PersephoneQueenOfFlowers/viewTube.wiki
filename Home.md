@@ -5,6 +5,6 @@ Welcome to the viewTube wiki!
 * [Schema](https://github.com/TheSethness/viewTube/wiki/Schema)
 * Sample State
 * Frontend Routes and Components
-* Backend Routes
+* [backend routes](https://github.com/TheSethness/viewTube/wiki/Backend-Routes)
 
 
