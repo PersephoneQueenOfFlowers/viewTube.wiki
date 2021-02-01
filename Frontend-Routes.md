@@ -10,7 +10,7 @@
 </li>
 <li><code>/feed</code><span>videoIndex</span>
 </li>
-<li><code>VideoItem</code><span>/videos/:videoId</span></li>
+<li><code>/videos/:videoId</code><span>VideoItem</span></li>
 </ul>
 
 <ul>
