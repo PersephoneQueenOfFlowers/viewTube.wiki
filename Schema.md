@@ -1,4 +1,4 @@
-# Postgres Database Schema
+# Db Schema
 ## users
 
 <table role="table">
