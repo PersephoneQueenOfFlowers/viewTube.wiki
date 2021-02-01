@@ -76,7 +76,12 @@
 <td align="left">not null, primary key</td>
 </tr>
 <tr>
-<td align="left"><code>body</code></td>
+<td align="left"><code>url</code></td>
+<td align="center">string</td>
+<td align="left">not null</td>
+</tr>
+<tr>
+<td align="left"><code>title</code></td>
 <td align="center">string</td>
 <td align="left">not null</td>
 </tr>
