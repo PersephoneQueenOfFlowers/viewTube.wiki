@@ -12,7 +12,7 @@
 </li>
 <li><code>/videos/:videoId</code><span>VideoItem</span></li>
 <li>
-<code>/users/:userId</code><span>ProfileComponent</span>
+<code>/users/:userId</code><span>Profile Page</span>
 </li>
 
 <li><code>/videos/new</code><span>VideoForm</span></li>
