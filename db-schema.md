@@ -1,4 +1,4 @@
-# Db Schema
+
 ## users
 
 <table role="table">
