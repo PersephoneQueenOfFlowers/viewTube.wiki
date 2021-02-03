@@ -1,4 +1,4 @@
-{
+```js{
  entities: {
     videos: {
       1: {
@@ -84,3 +84,4 @@
     currentUserId: 35
   }
 }
+```
