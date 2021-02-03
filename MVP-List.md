@@ -6,11 +6,11 @@ ViewTube is a video-sharing platform that allows users to upload, view, like, an
 Users can sign up, log in, and log out
 Users can also search videos by topic.
 Popular topics are listed as navigation.  
-2.5 Home page / Show page 
-3. Comments (02/03/2021)
+3 Home page / Show page 
+4. Comments (02/03/2021)
 Logged in users can comment on videos
 Comments are publicly available, but users are only able to make comments if they are logged in.  
-4. Likes (02/04/2021)
+5. Likes (02/04/2021)
 Logged in users can 'like' videos
 The number of likes is displayed for each video.
 6. Dashboard and Profile (02/05/2021)
