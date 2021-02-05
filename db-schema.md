@@ -188,6 +188,11 @@ comments
 <td align="left">not null, indexed, foreign key</td>
 </tr>
 <tr>
+<td align="left"><code>body</code></td>
+<td align="center">string</td>
+<td align="left">not null</td>
+</tr>
+<tr>
 <td align="left"><code>created_at</code></td>
 <td align="center">datetime</td>
 <td align="left">not null</td>
