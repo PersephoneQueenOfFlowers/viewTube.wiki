@@ -42,6 +42,8 @@
 <li>
 <code>POST /api/comments</code> - comment on a video</li>
 <li>
+<code>PATCH /api/comments</code> - update comment</li>
+<li>
 <code>DELETE /api/comment/:id</code> - delete comment for that video</li>
 </ul>
 
