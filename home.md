@@ -1,5 +1,7 @@
 Welcome to the viewTube wiki!
 
+#ViewTube Design Documents
+
 # viewTube
 * [MVP list](https://github.com/TheSethness/viewTube/wiki/MVP-List)
 * [schema](https://github.com/TheSethness/viewTube/wiki/db-schema)
