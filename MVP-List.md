@@ -3,14 +3,14 @@ ViewTube is a video-sharing platform that allows users to upload, view, like, an
  
 1. Hosting on Heroku (02/05/2021)
 2. New account creation, login (02/05/2021)
-* Users can sign up, log in, and log out
-* Users can also search videos by topic.
-* Popular topics are listed as navigation.  
+    * Users can sign up, log in, and log out
+    * Users can also search videos by topic.
+    * Popular topics are listed as navigation.  
 3. Home page / Show page 
-* home page and show page show curated videos based on user selections
-* home page asnd shoe page show related video tabs for logged-in users
-* show page shows a full page vid pane with related selections to the side
-* home page shows carousels of video rows 
+    * home page and show page show curated videos based on user selections
+    * home page asnd shoe page show related video tabs for logged-in users
+    * show page shows a full page vid pane with related selections to the side
+    * home page shows carousels of video rows 
 4. Comments (02/03/2021)
 * Logged in users can comment on videos
 * Comments are publicly available, but users are only able to make comments if they are logged in.  
