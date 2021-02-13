@@ -86,6 +86,11 @@
 <td align="left">not null</td>
 </tr>
 <tr>
+<td align="left"><code>description</code></td>
+<td align="center">string</td>
+<td align="left">not null</td>
+</tr>
+<tr>
 <td align="left"><code>author_id</code></td>
 <td align="center">integer</td>
 <td align="left">not null, indexed, foreign key</td>
